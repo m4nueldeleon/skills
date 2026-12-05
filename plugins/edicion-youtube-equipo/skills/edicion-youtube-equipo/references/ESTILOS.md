@@ -63,14 +63,20 @@ Sale de `equipo.json → marca` y del LEEME de cada plantilla:
 
 ## 6. Catálogo de plantillas
 
-> **[CATÁLOGO PENDIENTE]** Las plantillas de estilo se están terminando. Cuando estén aprobadas, quien mantiene el kit
-> agrega aquí una ficha por plantilla con: id, nombre, para qué contenido sirve, paleta (fondo, texto, acento, firma),
-> letra, cómo entran y salen las cosas, transiciones, sonido, una imagen fija y la ruta de su muestra y su editable en
-> el kit privado. Mientras tanto, la coordinación dice qué plantilla usar y su LEEME manda.
+Cinco plantillas (diciembre de 2026), cada una con su muestra terminada y su editable de Premiere en el kit privado
+(`estilos/<id>/` y la carpeta de entregas que indica `equipo.json`). Cada una trae su letra, su paleta, sus entradas y
+salidas, sus íconos y sus sonidos; ninguna entra de borroso a nítido.
 
-| Id | Nombre | Para qué contenido | Muestra | Editable |
+| Id | Nombre | Para qué contenido | No la uses para | Muestra y editable |
 |---|---|---|---|---|
-| — | — | — | — | — |
+| `papel-editorial` | Papel y plumón | Tutoriales y paso a paso, procesos del negocio (bandejas, facturas, mensajes), índices: papel impreso que se anota a plumón en la palabra exacta, cámara quieta | Historias emotivas, tráileres de ritmo muy rápido | `papel-editorial-muestra.mp4` · `editable/papel-editorial-premiere.xml` |
+| `pantalla-con-cara` | Te lo enseño en pantalla | Demos de una app: la pantalla real en una ventana, la cara siempre visible y el acercamiento con marcatexto en el botón que se nombra | Videos sin pantalla que mostrar, historias | `pantalla-con-cara-muestra.mp4` · `editable/pantalla-con-cara-premiere.xml` |
+| `plumon-pizarron` | Plumón y pizarrón | Métodos y conceptos que se dibujan: cifras a plumón sobre el set, hojas pegadas, un pliego que se escribe trazo por trazo | Demos de pantalla largas | `plumon-pizarron-muestra.mp4` · `editable/plumon-pizarron-premiere.xml` |
+| `ejecutivo-datos` | Tablero ejecutivo | Negocio con cifras (tiempo, dinero, multiplicadores): cada número se dibuja como anillo, columna o pictograma y corte seco de vuelta a cámara | Contenido emotivo o sin cifras | `ejecutivo-datos-muestra.mp4` · `editable/ejecutivo-datos-premiere.xml` |
+| `plano-tecnico` | Plano técnico | Sistemas, niveles y arquitectura de herramientas: lienzo de grafito, la cara en recuadro fijo, objetos isométricos de línea que se trazan, escalera numerada | Historias personales, contenido emotivo | `plano-tecnico-muestra.mp4` · `editable/plano-tecnico-premiere.xml` |
+
+Lo que es igual en todas (la marca): la arroba del canal visible y discreta todo el video, un toque del color de firma,
+la zona segura (nada a menos de 96 px del borde ni encima de la cara) y letra que se lee de 52 px o más.
 
 ## 7. Si a una plantilla le falta algo
 
