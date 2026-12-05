@@ -73,7 +73,10 @@ salidas, sus íconos y sus sonidos; ninguna entra de borroso a nítido.
 | `pantalla-con-cara` | Te lo enseño en pantalla | Demos de una app: la pantalla real en una ventana, la cara siempre visible y el acercamiento con marcatexto en el botón que se nombra | Videos sin pantalla que mostrar, historias | `pantalla-con-cara-muestra.mp4` · `editable/pantalla-con-cara-premiere.xml` |
 | `plumon-pizarron` | Plumón y pizarrón | Métodos y conceptos que se dibujan: cifras a plumón sobre el set, hojas pegadas, un pliego que se escribe trazo por trazo | Demos de pantalla largas | `plumon-pizarron-muestra.mp4` · `editable/plumon-pizarron-premiere.xml` |
 | `ejecutivo-datos` | Tablero ejecutivo | Negocio con cifras (tiempo, dinero, multiplicadores): cada número se dibuja como anillo, columna o pictograma y corte seco de vuelta a cámara | Contenido emotivo o sin cifras | `ejecutivo-datos-muestra.mp4` · `editable/ejecutivo-datos-premiere.xml` |
-| `plano-tecnico` | Plano técnico | Sistemas, niveles y arquitectura de herramientas: lienzo de grafito, la cara en recuadro fijo, objetos isométricos de línea que se trazan, escalera numerada | Historias personales, contenido emotivo | `plano-tecnico-muestra.mp4` · `editable/plano-tecnico-premiere.xml` |
+| `plano-tecnico` | Plano técnico | Clases y demos proyectadas desde la computadora: la pantalla al centro en una ventana técnica, con cajas, cotas y llamadas que se trazan hacia lo que se nombra; la cara en recuadro fijo; funciona con 1 o 2 cámaras | Historias personales, contenido emotivo | `plano-tecnico-muestra.mp4` · `editable/plano-tecnico-premiere.xml` |
+
+Todas funcionan con una sola cámara (los cortes a la segunda pasan a la primera con un acercamiento de 1.15–1.3×) y traen
+su pieza para la pantalla proyectada desde la computadora.
 
 Lo que es igual en todas (la marca): la arroba del canal visible y discreta todo el video, un toque del color de firma,
 la zona segura (nada a menos de 96 px del borde ni encima de la cara) y letra que se lee de 52 px o más.
