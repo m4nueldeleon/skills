@@ -32,6 +32,12 @@
       "strict": false
     },
     {
+      "name": "edicion-youtube-equipo",
+      "description": "Termina videos largos de YouTube en equipo con Premiere Pro y After Effects (Mac o Windows) a partir de un proyecto editable con capas por elemento. Abre el proyecto sin medios ni fuentes faltantes, aplica una plantilla de estilo, hace correcciones puntuales, exporta con el estándar (−14 LUFS, pico −1.5 dBTP) y audita la exportación con ffmpeg antes de que se suba. Además cubre reels, miniaturas, empaque y el instalador del kit. Úsala cuando digan «abre el editable», «corrige el minuto…», «exporta el video», «audita la exportación», «veredicto», «hoja de cuadros» o «instala el kit de edición». NO usar para cortar la voz, escribir guiones ni publicar por API.",
+      "source": "./plugins/edicion-youtube-equipo",
+      "strict": false
+    },
+    {
       "name": "editor-de-reels-con-ia",
       "description": "Edita grabaciones propias para Reels con FFmpeg, elige un inicio con evidencia de la transcripción y exporta subtítulos sincronizados, audio normalizado y formato vertical u horizontal.",
       "source": "./plugins/editor-de-reels-con-ia",

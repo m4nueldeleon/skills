@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "_nota": "EJEMPLO con valores de mentira. El equipo.json real lo manda la coordinación por un mensaje privado, se guarda en EdicionYouTube/equipo.json y nunca se sube a un repositorio ni a un chat público.",
+  "marca": {
+    "nombre": "Tu Marca",
+    "canal": "Tu Canal",
+    "arroba": "@TuCanal",
+    "paleta": {
+      "firma_oscuro": "#9f7aea",
+      "firma_claro": "#5a32a3"
+    }
+  },
+  "roles": {
+    "coordinacion": "Coordinación de contenido",
+    "editores": ["Editor 1", "Editor 2"],
+    "community": "Community manager",
+    "revisores": ["Dirección de marca"],
+    "publica": "Coordinación de contenido"
+  },
+  "drive": {
+    "carpeta_id": "ID-DE-LA-CARPETA-COMPARTIDA",
+    "ruta_local": "~/Google Drive/Unidades compartidas/Tu Marca/Edicion",
+    "carpeta_autopublicacion": "NOMBRE DE LA CARPETA QUE PUBLICA SOLA"
+  },
+  "kit": {
+    "repo": "tu-usuario/tu-kit-privado",
+    "carpeta_plantilla": "equipo/plantilla-remotion",
+    "carpeta_sfx_plantilla": "equipo/plantilla-remotion/public/sfx",
+    "carpeta_adobe": "equipo/adobe",
+    "carpeta_estilos": "equipo/estilos"
+  }
+}

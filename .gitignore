@@ -3,3 +3,10 @@ node_modules/
 .DS_Store
 __pycache__/
 *.pyc
+# Datos privados del kit de edición de YouTube: nunca a este repositorio público
+equipo.json
+*.auditoria.json
+*.veredicto.json
+*.checklist.md
+MI-INSTALACION.md
+registros/

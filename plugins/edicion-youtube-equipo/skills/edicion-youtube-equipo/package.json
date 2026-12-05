@@ -1,0 +1,14 @@
+{
+  "name": "edicion-youtube-equipo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill pública: terminar, auditar y entregar videos largos de YouTube en equipo con Premiere Pro y After Effects.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "revisar": "node scripts/revisar-entorno.mjs",
+    "auditar": "node scripts/auditar-export.mjs",
+    "instalar": "node instalador/instalar.mjs"
+  }
+}
