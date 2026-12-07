@@ -24,6 +24,16 @@ Ayuda a una persona sin experiencia técnica a convertir su grabación en un MP4
 - Los subtítulos se dibujan como PNG transparente y una capa de video. No se requiere `libass`. El texto del JSON se trata como texto, nunca como comandos.
 - El crudo no se sobrescribe. Todos los destinos deben ser nuevos. Si algo falla, informa el error y corrige la causa; no ocultes un paso fallido.
 
+## Reglas de todo video (7-dic-2026)
+
+- **Inicio que le habla a una industria.** De los tres inicios posibles, prefiere el que nombra primero a una industria (restauranteros, inmobiliarias, clínicas…), no a un nicho estrecho, y que en 3 s le dice a quien nunca ha visto a la persona qué gana si se queda.
+- **Cierre completo.** El reel termina con la idea cerrada y la última palabra completa, con 0.18 s o más de aire. Nunca en «y», «de», «que» ni a media lista. El margen por omisión deja 0.12 s: si el final queda justo, usa `--padding 0.18`.
+- **Sin pausas muertas.** Las pausas de más de 0.35 s entre frases se cortan: usa `--pause 0.35` (el valor por omisión, 0.55, deja pausas que se sienten lentas), salvo una pausa justificada que anotas en el informe. Ninguna palabra se recorta para pasar el umbral.
+- **Sin textos chiquitos de relleno.** Ni sellos de fecha ni textos de adorno en las imágenes de apoyo. Todo texto agregado mide 36 px o más de alto en el lienzo de 1080.
+- **Lo que se pone de ejemplo, se ve.** Orden para la imagen de apoyo: material real del negocio (la pantalla, el producto, sus fotos) → su banco de material → stock con licencia → generada con IA. Si el ejemplo es una marca, se ve su logo real o una captura real, nunca un ícono genérico ni un emoji.
+- **Nombres corregidos.** Verifica cada nombre de producto o marca en su fuente oficial; si se dijo mal, el subtítulo lo escribe bien y la palabra mocha se corta. Escucha cada corte que cae junto a un nombre propio (±1 s).
+- **Stock premium, a mano.** Si la persona tiene suscripción de stock premium (Envato u otra), busca ahí primero (su buscador o su MCP) y que ella **descargue a mano**: sus términos prohíben descargar con bots o scripts. Entrégale la lista: título, enlace y para qué segundo.
+
 ## Imágenes y acabado opcional
 
 Para imágenes de apoyo, parte de una imagen del usuario o genera una con la herramienta disponible y sus propios créditos. Usa una escena que explique lo que está diciendo y registra en qué segundo debe aparecer. El script `scripts/broll.mjs` inserta PNG/JPEG/WebP sobre el crudo, conserva el audio y no cambia su duración. Edita después para colocar subtítulos encima.

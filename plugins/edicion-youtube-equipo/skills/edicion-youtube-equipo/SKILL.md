@@ -50,6 +50,28 @@ El detalle, con sus medidas y su porqué, está en [references/REGLAS-EDITOR.md]
     con IA» en pantalla: el aviso va en la casilla de YouTube.
 12. **Nada horneado.** Ícono, efecto, transición o animación: cada uno se modifica pieza por pieza en Premiere.
 
+## Reglas de todo video (7-dic-2026)
+
+Valen para el video largo y para cada reel. Lo que ya cubren las reglas de arriba se queda con su medida, que es más
+estricta (52 px, por ejemplo); esto es lo que se suma. Sus casillas están en REGLAS-EDITOR §5.
+
+- **Logos reales en cada marca nombrada.** Toda marca o producto que se nombra en pantalla lleva su logo real
+  (simple-icons, `@lobehub/icons-static-svg` o el brand kit oficial). Un ícono genérico o un emoji en su lugar es falla.
+- **Gancho a una industria** (reels y apertura): le habla primero a una industria, no a un nicho estrecho, y en 3 s le
+  dice a quien nunca te ha visto qué gana si se queda.
+- **Cierre completo.** El video y cada reel terminan con la idea cerrada y la última palabra completa, con 0.18 s o más
+  de aire. Nunca en «y», «de», «que» ni a media lista.
+- **Sin pausas muertas.** Una pausa de más de 0.35 s entre frases es muerta, salvo una justificada (golpe, remate) y
+  anotada. Como los cortes de voz no se mueven sin avisar, se anota con su `mm:ss` y se avisa a la coordinación.
+- **Sin textos chiquitos de relleno:** ni sellos de fecha ni subtítulos de adorno, a ningún tamaño.
+- **B-roll en cada ejemplo, de la mejor fuente:** material real del negocio → banco de materiales del equipo → stock con
+  licencia → generado con IA (nunca una cara).
+- **Nombres corregidos.** Si se dijo mal un nombre de producto o marca, el subtítulo y el gráfico lo escriben como en su
+  fuente oficial y la palabra mocha se tapa o se avisa para cortarla. Cada corte junto a un nombre propio se oye (±1 s).
+- **Stock premium, a mano.** Si el equipo tiene suscripción de stock premium (Envato u otra), se busca ahí primero (su
+  buscador o su MCP) y se **descarga a mano**: sus términos prohíben descargar con bots o scripts. Claude entrega la
+  lista: título, enlace y para qué `mm:ss`.
+
 ## El flujo de un video
 
 | # | Paso | Quién | Puerta para pasar al siguiente |
