@@ -58,6 +58,7 @@ la verdad.
 | Archivo | Para qué |
 |---|---|
 | `SKILL.md` | Cómo trabaja Claude como tu director de arte |
+| `CODIGOS.md` | Los 20 códigos y las frases para pegar en ChatGPT con tu foto |
 | `FORMATOS.md` | Los 20 formatos, con su receta y un ejemplo de indicación |
 | `HUELLAS.md` | Las 12 huellas de IA: cómo se ven, cómo se evitan y cómo se corrigen |
 | `SUPER-PROMPT.md` | La plantilla que usa el configurador |

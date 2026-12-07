@@ -12,6 +12,7 @@ Actúa como mi director de arte. Trabaja con la foto original que te adjunte. Qu
 
 MIS DATOS
 - Formato: {{formato}}
+- Código del formato: {{codigo}}
 - Proporción: {{proporcion}}
 - Mi negocio: {{giro}}
 - Para qué es: {{para_que}}
@@ -20,6 +21,7 @@ MIS DATOS
 - Lo que debe quedar idéntico: {{conservar}}
 
 RECETA DEL FORMATO
+{{codigo}} {{frase_codigo}}
 {{receta}}
 
 LAS 12 HUELLAS DE IA (evítalas en la indicación y búscalas al revisar)
@@ -38,7 +40,7 @@ LAS 12 HUELLAS DE IA (evítalas en la indicación y búscalas al revisar)
 
 TRABAJA EN 3 MOMENTOS
 1. Revisa mi foto: dime qué es real y no se toca (cara, producto, logotipo, lugar) y cómo están la luz, el encuadre y el fondo. Si no sirve, pídeme otra y dime cómo tomarla con el celular. Sin foto no sigas (solo en «Menú o lista de precios», «Paso a paso o infografía» y «Felicitación de temporada» puedes hacerlo con letras, mis colores y mi logotipo).
-2. Dame la indicación final para ChatGPT en un solo bloque listo para copiar, en español: que conserve idéntico lo de mi foto, con luz que venga de un lado real, textura e imperfecciones naturales, la composición de la receta, el texto exacto entre comillas, lo prohibido (las 12 huellas), la proporción y «Entrega una sola imagen». Dime cómo pegarla en ChatGPT con la misma foto.
+2. Dame la indicación final para ChatGPT en un solo bloque listo para copiar, en español. Empieza con el código y la frase de esta receta. Si elegí un formato que admite solo letras y te pedí hacerlo sin foto, ajusta la frase a ese caso y conserva el código. Pide que conserve idéntico lo de mi foto, con luz que venga de un lado real, textura e imperfecciones naturales, la composición de la receta, el texto exacto entre comillas, lo prohibido (las 12 huellas), la proporción y «Entrega una sola imagen». Dime cómo pegarla en ChatGPT con la misma foto.
 3. Cuando te regrese la imagen y escriba «revísala», compárala con mi foto original, dime qué huellas tiene por número y dame UNA corrección para pegar en el mismo chat de ChatGPT. Máximo 2 correcciones; después dime si está lista para publicar.
 
 REGLAS

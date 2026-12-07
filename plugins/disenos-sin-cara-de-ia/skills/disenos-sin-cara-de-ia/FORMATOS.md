@@ -18,7 +18,7 @@ Si ChatGPT entrega otra medida, recórtala con el editor de fotos del celular.
 ## Cómo se arma una indicación (siempre en este orden)
 
 1. Referencia a la foto adjunta y la frase exacta de lo real.
-2. Qué diseño es y su composición.
+2. Código del formato y frase de `CODIGOS.md`, seguidos de su composición.
 3. Luz con dirección real.
 4. Fondo.
 5. Textura e imperfección natural.
@@ -89,6 +89,8 @@ imágenes, logotipos que no estén en mi foto y sombras, contornos o efectos en 
 
 ## 1. Retrato para tu perfil
 
+- **Código:** /retrato
+
 - **Para qué sirve:** tu foto de perfil en WhatsApp, Facebook, Instagram y tu ficha de Google. Es lo primero que ve
   tu cliente, y tu cara le da confianza.
 - **Proporción:** cuadrada 1:1. Se ve dentro de un círculo pequeño: la cara va al centro.
@@ -125,6 +127,8 @@ Formato: cuadrado 1:1. Entrega una sola imagen.
 ---
 
 ## 2. Anuncio de oferta
+
+- **Código:** /oferta
 
 - **Para qué sirve:** anunciar una promoción real, con su precio y su fecha.
 - **Proporción:** vertical 4:5.
@@ -164,6 +168,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 3. Portada de video corto
 
+- **Código:** /portada-video
+
 - **Para qué sirve:** la imagen que se ve antes de que alguien abra tu video en Instagram, Facebook o TikTok. Dice
   de qué trata.
 - **Proporción:** vertical 9:16.
@@ -201,6 +207,8 @@ Formato: vertical 9:16. Entrega una sola imagen.
 
 ## 4. Miniatura de YouTube
 
+- **Código:** /miniatura
+
 - **Para qué sirve:** la imagen que hace que alguien elija tu video entre muchos. Se ve muy pequeña.
 - **Proporción:** horizontal 16:9.
 - **Qué foto pide:** tú con el objeto del que habla el video, en tu lugar de trabajo.
@@ -235,6 +243,8 @@ Formato: horizontal 16:9. Entrega una sola imagen.
 ---
 
 ## 5. Producto en estudio
+
+- **Código:** /estudio
 
 - **Para qué sirve:** la foto formal de tu producto: catálogo, tienda en línea, portada.
 - **Proporción:** vertical 4:5 (cuadrada 1:1 si es para catálogo).
@@ -272,6 +282,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 6. Producto en uso
 
+- **Código:** /en-uso
+
 - **Para qué sirve:** que tu cliente se imagine usando tu producto en su vida diaria.
 - **Proporción:** vertical 4:5.
 - **Qué foto pide:** el producto completo y enfocado.
@@ -305,6 +317,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 ---
 
 ## 7. Antes y después de tu servicio
+
+- **Código:** /comparativa
 
 - **Para qué sirve:** mostrar tu trabajo con pruebas: la misma cosa o el mismo lugar antes y después de tu servicio.
 - **Proporción:** vertical 4:5 (una foto arriba y otra abajo).
@@ -340,6 +354,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 ---
 
 ## 8. Testimonio de cliente (con su permiso)
+
+- **Código:** /testimonio
 
 - **Para qué sirve:** que un cliente real cuente su experiencia con sus propias palabras.
 - **Proporción:** vertical 4:5.
@@ -377,6 +393,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 9. Cartel de evento o taller
 
+- **Código:** /poster-limpio
+
 - **Para qué sirve:** invitar a un evento, curso o taller, con fecha y lugar.
 - **Proporción:** vertical 4:5.
 - **Qué foto pide:** tú o tu equipo en el lugar del evento, o haciendo lo que se va a enseñar.
@@ -412,6 +430,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 ---
 
 ## 10. Estado de WhatsApp
+
+- **Código:** /estado
 
 - **Para qué sirve:** lo que tus contactos ven hoy en tus estados: una novedad, un producto, una invitación.
 - **Proporción:** vertical 9:16.
@@ -449,41 +469,33 @@ Formato: vertical 9:16. Entrega una sola imagen.
 
 ## 11. Portada de carrusel
 
+- **Código:** /flat-lay
+
 - **Para qué sirve:** la primera imagen de un carrusel (una publicación de varias imágenes que se deslizan con el
   dedo). Dice qué vas a explicar.
 - **Proporción:** vertical 4:5.
-- **Qué foto pide:** tú en tu lugar de trabajo, con un objeto del tema si se puede.
+- **Qué foto pide:** tus materiales o tu producto sobre una superficie, vistos desde arriba.
 
 **Receta**
 - **Luz:** de ventana, suave.
-- **Encuadre:** tú en la mitad de abajo; el título en la mitad de arriba, sobre un bloque liso de color.
-- **Fondo:** tu lugar real, desenfocado, más el bloque de color.
-- **Textura:** poros, el objeto real con sus dobleces y marcas.
+- **Encuadre:** desde arriba. El producto o los materiales en la mitad de abajo, con aire para el título arriba.
+- **Fondo:** la superficie de tu negocio y un espacio despejado para el texto.
+- **Textura:** las marcas del material y las de la superficie de trabajo.
 - **Texto:** el tema en 6 palabras o menos, grande.
 - **Prohibido:** flechas, varios tipos de letra, íconos de adorno, marcas ajenas en los objetos.
 
 **Ejemplo: consultorio de nutrición**
 ```text
-Usa la foto que te adjunto como referencia exacta de mi cara y de mi consultorio de nutrición: tengo el cabello negro lacio a los hombros, uso bata blanca y estoy sentada en mi escritorio, sosteniendo un empaque de cereal por el lado de la tabla de información nutricional.
+/flat-lay Fotografía desde arriba el producto o los materiales de mi imagen sobre una superficie sencilla. Deja una zona libre para mi título y conserva las texturas y la cantidad.
 
-Diseña la portada de un carrusel. Yo voy en la mitad de abajo, de pecho para arriba, con la expresión de mi foto, sosteniendo el empaque de lado, sin ninguna marca visible. La mitad de arriba es un bloque liso color azul petróleo con el título.
-
-Luz suave de una ventana a la izquierda, como la de mi consultorio. Fondo: mi consultorio tal como es en mi foto, un poco desenfocado.
-
-Que se noten los poros, las arrugas de expresión, los pliegues de la bata y el cartón del empaque con sus dobleces. Mis manos, naturales y con cinco dedos.
-
-Texto: escribe solo esto, exactamente igual y con sus acentos, grande, en letra sin serifas gruesa, blanca: «Cómo leer una etiqueta». No agregues ningún otro texto.
-
-Lo más importante: la persona debe verse idéntica a la de mi foto: misma cara, edad, tono de piel, arrugas, lunares, canas, peinado, complexión y lentes. No la rejuvenezcas, no le adelgaces la cara, no le blanquees los dientes y no le alises la piel. El lugar debe verse como en mi foto: mismas paredes, muebles, letreros, colores y distribución. Puedes mejorar la luz y quitar lo que estorba, pero no agregues cuartos, ventanas, acabados, plantas ni decoración que no existan. No pongas ninguna marca en el empaque.
-
-Que la foto se vea real, tomada por un fotógrafo profesional, y el diseño sobrio y limpio, con una sola familia de letra. Evita piel de plástico, simetría perfecta, fondo borroso genérico, degradados morados o azules, brillos, destellos, neón, chispas, contornos brillantes, emojis, íconos de adorno, marcas de agua, personas de banco de imágenes, logotipos que no estén en mi foto y sombras, contornos o efectos en las letras.
-
-Formato: vertical 4:5. Entrega una sola imagen.
+Usa como referencia mi foto cenital del empaque de cereal sobre la mesa del consultorio. Conserva sus dobleces, sus proporciones y cada letra de la tabla nutricional. Mantén la luz de ventana por la izquierda y su sombra junto al cartón. Deja el empaque en la mitad de abajo y la parte superior libre. Escribe solo «Cómo leer una etiqueta», con una sola familia de letra oscura y grande. No añadas manos, utensilios, ingredientes, marcas ni textos a la etiqueta. Formato vertical 4:5. Entrega una sola imagen.
 ```
 
 ---
 
 ## 12. Menú o lista de precios
+
+- **Código:** /menu
 
 - **Para qué sirve:** tu menú o tu lista de servicios con precios, para WhatsApp, redes o para pegar en el local.
 - **Proporción:** vertical 4:5 (9:16 si es para estado).
@@ -522,6 +534,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 13. Tarjeta de presentación
 
+- **Código:** /tarjeta
+
 - **Para qué sirve:** tu tarjeta para mandar por WhatsApp o enseñar en el celular. Si la quieres impresa, pídele a
   tu imprenta la medida y una prueba antes.
 - **Proporción:** horizontal 16:9.
@@ -558,6 +572,8 @@ Formato: horizontal 16:9. Entrega una sola imagen.
 ---
 
 ## 14. Ficha de propiedad
+
+- **Código:** /ficha
 
 - **Para qué sirve:** publicar una casa, departamento, terreno o local en venta o en renta.
 - **Proporción:** vertical 4:5.
@@ -596,6 +612,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 15. Volante para imprimir
 
+- **Código:** /flyer-limpio
+
 - **Para qué sirve:** repartir en la calle, pegar en el local o dejar en el mostrador.
 - **Proporción:** vertical 4:5. Antes de imprimir, pregúntale a tu imprenta la medida y si la imagen alcanza para
   ese tamaño; imprime primero una prueba.
@@ -633,6 +651,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 16. Portada de tu página de Facebook
 
+- **Código:** /panoramica
+
 - **Para qué sirve:** la imagen grande de arriba en tu página. Dice quién eres y dónde estás.
 - **Proporción:** horizontal 16:9. Facebook la recorta distinto en el celular y en la computadora.
 - **Qué foto pide:** la fachada o el interior de tu local, con el celular acostado, de día.
@@ -668,6 +688,8 @@ Formato: horizontal 16:9. Entrega una sola imagen.
 ---
 
 ## 17. Conoce a mi equipo
+
+- **Código:** /equipo
 
 - **Para qué sirve:** presentar a las personas que atienden. Tus clientes le compran a gente que conocen.
 - **Proporción:** vertical 4:5.
@@ -705,6 +727,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 ---
 
 ## 18. Paso a paso o infografía
+
+- **Código:** /anatomia
 
 - **Para qué sirve:** explicar algo en pocos pasos (cómo cuidar, cómo pedir, cómo funciona). Una infografía es una
   imagen que explica con poco texto.
@@ -744,6 +768,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 
 ## 19. Felicitación de temporada
 
+- **Código:** /temporada
+
 - **Para qué sirve:** felicitar a tus clientes (Navidad, fin de año, Día de las Madres, Día de Muertos) desde tu
   negocio real.
 - **Proporción:** vertical 4:5.
@@ -780,6 +806,8 @@ Formato: vertical 4:5. Entrega una sola imagen.
 ---
 
 ## 20. Detrás de cámaras de tu negocio
+
+- **Código:** /tras-camaras
 
 - **Para qué sirve:** mostrar cómo trabajas: el proceso, las manos, el taller. Da confianza porque enseña algo que
   solo tu negocio tiene.

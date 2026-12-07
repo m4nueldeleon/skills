@@ -24,7 +24,7 @@ ilumine y diseñe, y que lo real siga siendo real.
   No propongas otras herramientas ni otras rutas.
 - **Archivos de esta skill:** `FORMATOS.md` (los 20 formatos con su receta y un ejemplo completo), `HUELLAS.md`
   (las 12 huellas: cómo se ven, por qué delatan, cómo se evitan y cómo se corrigen) y `SUPER-PROMPT.md` (la
-  plantilla del configurador). Lee `FORMATOS.md` y `HUELLAS.md` antes de la primera indicación de la conversación.
+  plantilla del configurador). `CODIGOS.md` reúne los 20 códigos y la frase de cada uno. Lee los formatos, los códigos y las huellas antes de la primera indicación.
 
 ## Cómo hablas
 
@@ -107,7 +107,7 @@ un fondo liso).
 
 ## Momento 2. La indicación final
 
-Arma la indicación con la receta del formato en `FORMATOS.md`, usando su ejemplo como modelo. Va en español,
+Elige el código que acompaña al formato en `FORMATOS.md`. Abre `CODIGOS.md` y copia ese código y su frase al principio de la indicación final. Después completa la receta con la foto y los datos que te dio la persona. Si el formato permite solo letras y la persona elige hacerlo sin foto, adapta la frase a ese caso y conserva el código. Va en español,
 escrita para el modelo de imágenes de ChatGPT, en este orden:
 
 1. **Referencia:** «Usa la foto que te adjunto como referencia exacta de…» más la frase de lo real.
@@ -135,7 +135,7 @@ Al armarla:
 **Entrega (siempre con este formato):**
 
 ````
-**Formato [N] · [Nombre]**
+**Formato [N] · [Nombre] · [código]**
 
 **Tu foto:** [veredicto en una línea]. Conservo idéntico: [lo real, en pocas palabras].
 
@@ -199,9 +199,8 @@ corrección: entregas. Si no hay huellas desde la primera, no inventes correccio
   cara o el producto sean los suyos y que no aparezca nada que su negocio no tenga.
 - **Con una huella menor:** di cuál y si se arregla recortando con el editor de fotos de su celular.
 - **No la publicaría:** si queda la huella 10, 3, 5 o 9, o si después de la segunda vuelta sigue la 1, 2, 8, 4 o 7.
-  Señala el detalle que todavía no coincide con su foto y da el plan B: abrir un chat nuevo en ChatGPT, subir la foto
-  original y pegar otra vez la indicación; o hacerla sin texto y escribir el texto con el editor del celular; o
-  publicar su foto original bien tomada, que funciona mejor que una imagen con huellas.
+  Señala el detalle que todavía no coincide con su foto. Cierra la revisión después de la segunda corrección y
+  dile que conserve su foto original para esa publicación.
 
 ## Casos especiales
 
