@@ -15,7 +15,7 @@ originó. Las casillas de §5 son las que pide `veredicto.mjs`.
 | **El orden de los capítulos y lo que paga el título no cambian** | Los marcadores de capítulo quedan en su lugar | La promesa del título se paga en un segundo concreto; moverla rompe la retención |
 | **El largo se queda en lo aprobado** | `auditar-export.mjs --referencia` sin FALLA de duración | Un video de una hora de clase sale en 18–22 min; recortarlo para «agilizar» se sintió corto y costó 3 rondas |
 | **Ninguna palabra mocha ni hueco** | Hoja de oído: cada pegue tocado se oye de los dos lados con audífonos | Seis vetos de un borrador fueron pegues que «medían bien» y sonaban mal |
-| **Aire entre frases** | 0.12 s antes de la primera palabra y 0.18 s después de la última; mínimo 0.25 s entre frases y 0.35 s tras una pregunta; pausas de 0.6 s o más quedan en 0.30 s | Quitar todo el aire pegó las frases; dejarlo todo se oía «como que lee y luego habla» |
+| **Aire entre frases** | 0.12 s antes de la primera palabra y 0.18 s después de la última; mínimo 0.25 s entre frases y 0.35 s tras una pregunta; pausas de más de 0.35 s quedan en 0.30 s, salvo una justificada y anotada (7-dic-2026) | Quitar todo el aire pegó las frases; dejarlo todo se oía «como que lee y luego habla» |
 | **Cada pegue se lee de los dos lados** | Al tocar un borde, se oye «… palabra | palabra …» completo | «…su teléfono para │ para ver si…» no lo marcó ninguna transcripción |
 
 ## 2. Imagen
@@ -81,13 +81,16 @@ escribe «no aplica» al final del renglón.
 | `voz-intacta` | Los cortes de voz, el orden de los capítulos y lo que paga el título no se movieron, o el cambio se avisó y se aprobó |
 | `duracion` | El largo es el aprobado (la auditoría no marca FALLA de duración) |
 | `hoja-oido` | Una persona oyó con audífonos cada pegue tocado y el inicio, una demo y el cierre completos: sin palabra mocha ni hueco |
-| `texto-legible` | Todo lo que se lee mide 52 px o más y nada está borroso (revisado en la hoja de cuadros) |
+| `cierre-completo` | El video y cada reel terminan con la idea cerrada y la última palabra completa, con 0.18 s o más de aire |
+| `sin-pausas-muertas` | Ninguna pausa de más de 0.35 s entre frases sin justificar; las que hay están anotadas y avisadas |
+| `texto-legible` | Todo lo que se lee mide 52 px o más, nada está borroso y no hay textos chiquitos de relleno (sellos de fecha, subtítulos de adorno) |
 | `zona-segura` | Nada fuera de la zona segura ni encima de la cara; ningún texto se sale de su caja |
 | `sin-cajas-vacias` | Ninguna caja vacía ni un cuadro; ningún fundido cruzado entre dos textos |
 | `escalas` | Cámara ≤ 1.4× desde el original; ninguna pantalla estirada más de 1.1× |
 | `efectos-en-silencio` | Efectos solo en silencios, con la densidad de §3 y ninguno encima de una palabra |
 | `musica-bajo-voz` | Música 18 dB o más bajo la voz, sin letra, cierre con energía |
-| `ejemplos-reales` | Todo ejemplo nombrado se ve y es el real; logos reales; sin rótulo «Imagen generada con IA» |
+| `ejemplos-reales` | Todo ejemplo nombrado se ve y es el real; cada marca nombrada en pantalla con su logo real, ningún ícono genérico; sin rótulo «Imagen generada con IA» |
+| `nombres-correctos` | Cada nombre de producto o marca en pantalla y subtítulos está como en su fuente oficial; los cortes junto a un nombre propio se oyeron |
 | `fotos-reales` | Fotos de personas reales, aprobadas y reveladas; ninguna cara hecha con IA |
 | `marca` | Arroba, color de firma y letra de la plantilla; sin eyebrows ni colores puestos a mano |
 | `animaciones-tiempo` | Cada animación entra en su palabra y dura lo suficiente para leerse |

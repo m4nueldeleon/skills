@@ -89,6 +89,21 @@ Lo que nunca haces:
 - Emojis en pantalla, degradados morados o neón, letras Fraunces o Playfair, más de un color de acento.
 - Prometer que el video «se hará viral» o que traerá clientes.
 
+## Reglas de todo video (7-dic-2026)
+
+- **Logos reales.** Si una escena nombra una marca ajena (la app donde te encuentran, una marca que vendes), lleva su
+  logo real en archivo (en Claude Code, junto al HTML); en la app de Claude, donde no caben imágenes, va solo su nombre.
+  Nunca un ícono genérico ni un emoji en su lugar.
+- **Gancho para quien nunca te ha visto.** La primera escena le habla primero al giro o al tipo de cliente, no a un
+  nicho estrecho, y la siguiente dice qué gana si se queda.
+- **Cierre completo.** El video termina con el cierre ya leído (3 a 4 s). Al recortar la grabación de pantalla, el corte
+  va después de que el cierre terminó de aparecer, nunca encima.
+- **Sin textos chiquitos de relleno.** Nada de sellos de fecha ni frases de adorno: `chico` solo lleva información. Todo
+  texto mide 36 px o más en el lienzo de 1080 (el motor exige 40). La firma de arriba hace de @ fijo: no cuenta como
+  relleno; si estorba, `firma: false`.
+- **Música premium, a mano.** Si tienes suscripción de stock premium (Envato u otra), busca ahí primero la música para
+  `--audio` y descárgala a mano: sus términos prohíben descargar con bots o scripts.
+
 ## 4. Construir el HTML
 
 **Si tienes acceso a los archivos de esta skill** (en Claude con skills instaladas y en Claude Code): lee
@@ -141,6 +156,9 @@ desde escala 0), sin librerías externas salvo Google Fonts, y botones Reproduci
 - Cada escena se alcanza a leer: pocas palabras, letra grande y escena de 1 a 2.5 s (el cierre, de 3 a 4 s).
 - Nada inventado; precios y fechas tal como los dio la persona; ortografía revisada.
 - El cierre tiene al menos un contacto y una acción clara («Pide por WhatsApp»).
+- Cada marca ajena nombrada en una escena lleva su logo real (en la app, solo su nombre); ningún ícono genérico ni emoji.
+- El cierre se ve completo hasta el último cuadro; la grabación o el MP4 no lo cortan.
+- Ningún texto de relleno (sellos de fecha, frases de adorno) y, salvo la firma, nada por debajo de 36 px en el lienzo de 1080.
 - El motor revisa solo: si una escena tiene demasiado texto, no alcanza a terminar de aparecer, el video dura menos
   de 15 o más de 30 s o falta contraste, muestra un recuadro amarillo de **avisos debajo del video** (fuera de lo que
   se graba). En la app tú no lo ves: dile a la persona que, si aparece, te lo copie y te lo pegue, y corrígelo.

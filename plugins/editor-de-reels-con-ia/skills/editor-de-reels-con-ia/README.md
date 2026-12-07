@@ -125,6 +125,10 @@ La imagen cubre la pantalla del segundo 3 al 6 y conserva tu voz. Se inserta **a
 - Verifica que el rostro y las partes importantes quepan en el encuadre.
 - Mira el video con el volumen habitual de tu teléfono.
 - Asegúrate de tener permiso para utilizar el video y las imágenes.
+- La última palabra se oye completa y queda al menos 0.18 s de silencio después; la última frase cierra la idea.
+- Ninguna pausa de más de 0.35 s entre frases (edita con `--pause 0.35`), salvo una que dejaste a propósito.
+- Cada marca que aparece en pantalla lleva su logo real, no un ícono genérico.
+- Ningún texto agregado mide menos de 36 px de alto (lienzo de 1080) y no hay sellos de fecha ni textos de adorno.
 
 La reducción de ruido es ligera: no reconstruye una voz saturada ni elimina todas las conversaciones de fondo. Las pausas se detectan por volumen, no por significado; la música constante puede impedir detectarlas. El asistente debe revisar las tomas repetidas porque el script no reconoce errores de discurso. El zoom es un movimiento visual, no cambia el foco óptico de la cámara.
 
