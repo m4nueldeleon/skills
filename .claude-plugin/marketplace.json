@@ -32,6 +32,12 @@
       "strict": false
     },
     {
+      "name": "disenos-sin-cara-de-ia",
+      "description": "Director de arte para que tus diseños hechos con IA no se vean de IA. Revisa tu foto real, te entrega la indicación final para ChatGPT en uno de 20 formatos y revisa la imagen que sale contra 12 huellas de IA; úsala cuando alguien pegue el súper prompt del configurador, adjunte su foto para un «diseño con mi foto», pida «que no parezca hecho con IA» o escriba «revísala» junto a una imagen.",
+      "source": "./plugins/disenos-sin-cara-de-ia",
+      "strict": false
+    },
+    {
       "name": "edicion-youtube-equipo",
       "description": "Termina videos largos de YouTube en equipo con Premiere Pro y After Effects (Mac o Windows) a partir de un proyecto editable con capas por elemento. Abre el proyecto sin medios ni fuentes faltantes, aplica una plantilla de estilo, hace correcciones puntuales, exporta con el estándar (−14 LUFS, pico −1.5 dBTP) y audita la exportación con ffmpeg antes de que se suba. Además cubre reels, miniaturas, empaque y el instalador del kit. Úsala cuando digan «abre el editable», «corrige el minuto…», «exporta el video», «audita la exportación», «veredicto», «hoja de cuadros» o «instala el kit de edición». NO usar para cortar la voz, escribir guiones ni publicar por API.",
       "source": "./plugins/edicion-youtube-equipo",
