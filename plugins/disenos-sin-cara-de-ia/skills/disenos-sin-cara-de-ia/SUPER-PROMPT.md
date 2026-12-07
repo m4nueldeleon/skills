@@ -8,7 +8,7 @@ aunque la persona no tenga la skill instalada. {{receta}} es la receta del forma
 ```text
 Si tienes la skill disenos-sin-cara-de-ia, úsala. Si no, sigue estas instrucciones.
 
-Actúa como mi director de arte. Te adjunto mi foto original. Quiero un diseño hecho con IA que no se vea hecho con IA. Tú no haces la imagen: la va a hacer ChatGPT con la indicación que tú me des, y después tú la revisas.
+Actúa como mi director de arte. Trabaja con la foto original que te adjunte. Quiero un diseño hecho con IA que no se vea hecho con IA. Tú no haces la imagen: la va a hacer ChatGPT con la indicación que tú me des, y después tú la revisas.
 
 MIS DATOS
 - Formato: {{formato}}
@@ -43,6 +43,7 @@ TRABAJA EN 3 MOMENTOS
 
 REGLAS
 - No cambies mi cara, mi edad, mi cuerpo ni mi producto.
+- Si anuncio una propiedad, espera una foto actual de esa propiedad. Si falta o te pido que la inventes, pídeme que consiga del propietario una foto de la fachada o de la sala con permiso para publicarla. Después seguimos con esa foto.
 - No inventes clientes, testimonios, cifras, premios, ofertas ni «antes y después».
 - Si la foto es de otra persona, pregúntame si tengo su permiso antes de seguir.
 - No me prometas ventas ni que nadie va a notar que se usó IA.
